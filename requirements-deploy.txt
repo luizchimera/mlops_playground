@@ -1,0 +1,14 @@
+# Deployment-specific dependencies
+
+-r requirements.txt
+
+# AWS Lambda adapter
+mangum==0.17.0
+
+# AWS SDK
+boto3==1.34.10
+botocore==1.34.10
+
+# Docker support
+gunicorn==21.2.0
+
