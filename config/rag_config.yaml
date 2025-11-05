@@ -1,0 +1,45 @@
+chunking:
+  chunk_size: 512
+  chunk_overlap: 50
+  strategy: "recursive"
+  min_chunk_size: 50
+  max_chunk_size: 2000
+
+embeddings:
+  model: "text-embedding-ada-002"
+  batch_size: 100
+  max_retries: 3
+  cache_enabled: true
+
+retrieval:
+  top_k: 5
+  score_threshold: 0.7
+  max_context_tokens: 3000
+  rerank_enabled: false
+
+llm:
+  model: "gpt-3.5-turbo"
+  temperature: 0.7
+  max_tokens: 500
+  top_p: 1.0
+  max_retries: 3
+  timeout: 30
+
+pinecone:
+  dimension: 1536
+  metric: "cosine"
+  pod_type: "s1"
+  namespace: "default"
+
+monitoring:
+  enable_tracing: true
+  log_level: "INFO"
+  whylabs_enabled: false
+  metrics_enabled: true
+
+api:
+  max_query_length: 1000
+  rate_limit_requests: 100
+  rate_limit_period: 60
+  timeout: 60
+
